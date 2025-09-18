@@ -1,0 +1,17 @@
+C:\Users\jenka\source\repos\AppGE\AppGE\bin\Debug\AppGE.exe.config
+C:\Users\jenka\source\repos\AppGE\AppGE\bin\Debug\AppGE.exe
+C:\Users\jenka\source\repos\AppGE\AppGE\bin\Debug\AppGE.pdb
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.csproj.AssemblyReference.cache
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.cerdos.resources
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.Form1.resources
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.principal.resources
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.Properties.Resources.resources
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.csproj.GenerateResource.cache
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.csproj.CoreCompileInputs.cache
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.exe
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.pdb
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.cabras.resources
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.vacas.resources
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.registrovaca.resources
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.LecheCabra.resources
+C:\Users\jenka\source\repos\AppGE\AppGE\obj\Debug\AppGE.cabrasF.resources
